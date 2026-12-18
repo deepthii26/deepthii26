@@ -9,7 +9,7 @@
 
 I design and build web apps end to end, from the interfaces people use<br>to the APIs and data behind them, with AI where it is genuinely useful.
 
-**[View my portfolio →](https://deepthi-cj-portfolio.vercel.app/)**
+<a href="https://deepthi-cj-portfolio.vercel.app/"><img alt="View my portfolio" src="https://img.shields.io/badge/VIEW%20MY%20PORTFOLIO%20%E2%86%92-8b5e6b?style=for-the-badge&logo=vercel&logoColor=white"></a>
 
 </div>
 
