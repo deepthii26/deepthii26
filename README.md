@@ -53,10 +53,18 @@ From the interfaces people use to the APIs and data behind them, with AI where i
 
 </div>
 
+## [ GITHUB STATS ]
+
+<div align="center">
+
+<img alt="Deepthi's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=deepthii26&show_icons=true&hide_rank=true&hide=stars,issues&line_height=32&title_color=f8c8dc&icon_color=d98599&text_color=c9d1d9&bg_color=0f172a&hide_border=true&disable_animations=true" /> <img alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deepthii26&layout=compact&langs_count=6&title_color=f8c8dc&icon_color=d98599&text_color=c9d1d9&bg_color=0f172a&hide_border=true&disable_animations=true" />
+
+</div>
+
 ## [ CONNECT ]
 
 <div align="center">
 
-[Portfolio](https://deepthi-cj-portfolio.vercel.app/) | [LinkedIn](https://linkedin.com/in/deepthicj) | [Email](mailto:deepthicj205@gmail.com)
+<a href="https://deepthi-cj-portfolio.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/PORTFOLIO-deepthi--cj--portfolio-8b5e6b?style=for-the-badge&logo=vercel&logoColor=white&labelColor=26374a"></a> <a href="https://linkedin.com/in/deepthicj"><img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-deepthicj-8b5e6b?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTIwLjQ1IDIwLjQ1aC0zLjU2di01LjU3YzAtMS4zMy0uMDItMy4wNC0xLjg1LTMuMDQtMS44NSAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjh6TTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEzIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTN6TTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDV6TTIyLjIyIDBIMS43N0MuNzkgMCAwIC43NyAwIDEuNzN2MjAuNTRDMCAyMy4yMy43OSAyNCAxLjc3IDI0aDIwLjQ1Yy45OCAwIDEuNzgtLjc3IDEuNzgtMS43M1YxLjczQzI0IC43NyAyMy4yIDAgMjIuMjIgMHoiLz48L3N2Zz4%3D&labelColor=26374a"></a> <a href="mailto:deepthicj205@gmail.com"><img alt="Email" src="https://img.shields.io/badge/EMAIL-deepthicj205%40gmail.com-8b5e6b?style=for-the-badge&logo=gmail&logoColor=white&labelColor=26374a"></a>
 
 </div>
