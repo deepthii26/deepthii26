@@ -30,19 +30,14 @@ I design and build web apps end to end, from the interfaces people use<br>to the
 
 <div align="center">
 
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,r&theme=dark" />
-
-**Frontend & Backend**
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,fastapi,tailwind,html,css&theme=dark" />
-
-**Data, AI & Tools**
-
-<img src="https://skillicons.dev/icons?i=mongodb,postgres,sqlite,redis,docker,firebase,opencv,flutter,git,github&theme=dark" />
-
-![Algorand](https://img.shields.io/badge/-111827?style=for-the-badge&logo=algorand&logoColor=white)
+<table>
+  <tr><td align="right"><b>Languages</b></td><td align="left"><img height="40" src="https://skillicons.dev/icons?theme=dark&i=python,ts,js,java,c,cpp,r" alt="Languages: python, ts, js, java, c, cpp, r"></td></tr>
+  <tr><td align="right"><b>Frontend</b></td><td align="left"><img height="40" src="https://skillicons.dev/icons?theme=dark&i=react,nextjs,tailwind,html,css,flutter" alt="Frontend: react, nextjs, tailwind, html, css, flutter"></td></tr>
+  <tr><td align="right"><b>Backend</b></td><td align="left"><img height="40" src="https://skillicons.dev/icons?theme=dark&i=nodejs,express,fastapi" alt="Backend: nodejs, express, fastapi"></td></tr>
+  <tr><td align="right"><b>Data</b></td><td align="left"><img height="40" src="https://skillicons.dev/icons?theme=dark&i=mongodb,postgres,sqlite,redis,firebase" alt="Data: mongodb, postgres, sqlite, redis, firebase"></td></tr>
+  <tr><td align="right"><b>AI & Tools</b></td><td align="left"><img height="40" src="https://skillicons.dev/icons?theme=dark&i=opencv,docker,git,github" alt="AI & Tools: opencv, docker, git, github"></td></tr>
+  <tr><td align="right"><b>Web3</b></td><td align="left"><img height="28" src="https://img.shields.io/badge/Algorand-111827?style=for-the-badge&logo=algorand&logoColor=white" alt="Algorand"></td></tr>
+</table>
 
 </div>
 
