@@ -1,11 +1,13 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:f8c8dc,35:8b5e6b,70:26374a,100:0f172a&height=185&section=header&text=Deepthi%20C%20J&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&stroke=f8c8dc&strokeWidth=1)
+<a href="https://deepthi-cj-portfolio.vercel.app/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.svg">
+    <img alt="Deepthi C J, full-stack and AI developer. 15+ hackathons, 4 wins, Mangalore, India. Open to work." src="./banner-light.svg" width="100%">
+  </picture>
+</a>
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=15&pause=1100&color=F8C8DC&center=true&vCenter=true&width=780&lines=full-stack+%26+AI+developer;15%2B+hackathons%2C+4+wins;building+AI+that+is+genuinely+useful)
-
-**Full-stack & AI developer who designs and builds web apps end to end.**  
-From the interfaces people use to the APIs and data behind them, with AI where it is genuinely useful.
+I design and build web apps end to end, from the interfaces people use<br>to the APIs and data behind them, with AI where it is genuinely useful.
 
 **[View my portfolio →](https://deepthi-cj-portfolio.vercel.app/)**
 
@@ -23,15 +25,6 @@ From the interfaces people use to the APIs and data behind them, with AI where i
 | **College** | St. Joseph Engineering College, B.E. CSBS (2027) |
 | **Hackathons** | 15+ competed, 4 wins |
 | **Status** | Open to work |
-
-## [ SELECTED PROJECTS ]
-
-- **[Anchor](https://github.com/deepthii26/Anchor)**: freelance marketplace with AI-ranked proposals and Algorand escrow
-- **[Accord](https://github.com/deepthii26/Accord)**: AI seller agents negotiate terms before escrow on Algorand ([live](https://innorve-three.vercel.app/))
-- **[Orbit](https://github.com/deepthii26/Orbit)**: multi-agent workspace for founders, built with Gemini
-- **[Inception](https://github.com/deepthii26/Inception)**: hospital inventory forecasting and supply transfers
-- **[XtremeCare](https://github.com/deepthii26/XtremeCare)**: smart medication dispenser with face and gesture checks on ESP32
-- **[Parcelwise](https://github.com/deepthii26/parcelwise)**: AI agents negotiate courier delivery prices
 
 ## [ TECH STACK ]
 
